@@ -1,6 +1,6 @@
 # AGENTS.md — LudoTrace Site
 
-Canonical instructions for this repo. `CLAUDE.md` points here.
+Canonical instructions for this repo. `CLAUDE.md` imports it.
 
 ## What this is
 
@@ -101,3 +101,8 @@ GitHub, single remote (`github.com/ludotrace/ludotrace.github.io`). Issues and P
 
 All changes go through a branch + PR, never directly to `main`. Branch naming:
 `<type>/<short-description>`.
+Write `Resolves #N` only for an issue the PR fully resolves; for anything less write
+`Part of #N`. Give every issue one type label when you file it: `bug`, `enhancement`,
+`documentation`, or `question`.
+
+Docs state what is true now. Git history and closed issues hold how it got that way.
